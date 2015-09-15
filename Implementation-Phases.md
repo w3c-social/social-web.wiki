@@ -13,4 +13,4 @@ Recommended phases for implementation of [3 main deliverables of Social WG](http
 
 ## Federation
 
-* Removed shared shared state between those **>= 3 (sub)domains** by switching to federaion
+* Removed shared shared state between those **>= 3 (sub)domains** by switching to federation
