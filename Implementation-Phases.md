@@ -4,7 +4,7 @@ Recommended phases for implementation of [3 main deliverables of Social WG](http
 
 ## Social Data & Syntax
 
-* Single JSON-LD file with representation of all the data with URLs on **>= 3 (sub)domains**
+* Single JSON file with representation of all the data with URLs on **>= 3 (sub)domains**
 
 ## Social API
 
